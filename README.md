@@ -27,8 +27,8 @@ AI systems are increasingly used to make consequential decisions about people. C
 ├── results/
 │   ├── age_fpr_chart.png
 │   └── sex_fnr_chart.png
-├── requirements.txt
-└── README.md
+├── README.md
+└── requirements.txt
 ```
 
 ## How to Run
